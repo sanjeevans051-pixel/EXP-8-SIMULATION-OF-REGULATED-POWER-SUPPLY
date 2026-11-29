@@ -32,6 +32,10 @@ Procedure
 •	Load voltage 
 ________________________________________
 Observation
+<img width="1173" height="238" alt="EXP 7 diagram" src="https://github.com/user-attachments/assets/4cd5ebad-818f-4df7-bc43-e64a4c4de6c9" />
+RESULT OUTPUT
+<img width="1205" height="240" alt="EXP 7 output" src="https://github.com/user-attachments/assets/3e0d94e4-80ff-41b0-81b4-13840b985078" />
+
 
 
 
