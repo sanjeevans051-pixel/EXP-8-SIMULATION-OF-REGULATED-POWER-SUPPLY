@@ -10,7 +10,10 @@ Components Required
 •	Smoothing capacitor 
 •	Zener diode 
 •	Series resistor 
-•	Load resistor 
+•	Load resistor
+circuit diagrram:
+<img width="1173" height="238" alt="WhatsApp Image 2026-11-26 at 10 42 37 AM" src="https://github.com/user-attachments/assets/6e659f00-b2a2-4d45-bab4-d4ad3b767ba0" />
+
 ________________________________________
 Procedure
 1.	Double-click on the LTspice icon and open a new schematic window. 
@@ -33,6 +36,7 @@ Procedure
 ________________________________________
 Observation
 
+<img width="1205" height="240" alt="WhatsApp Image 2026-11-26 at 10 42 37 AM (1)" src="https://github.com/user-attachments/assets/80c49672-14ca-4290-8b64-7b8d4a3aa813" />
 
 
 
