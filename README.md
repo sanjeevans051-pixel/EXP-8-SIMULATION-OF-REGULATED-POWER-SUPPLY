@@ -1,4 +1,4 @@
-# EXP-8-SIMULATION-OF-REGULATED-POWER-SUPPLY
+<img width="1723" height="315" alt="EXP 8 output" src="https://github.com/user-attachments/assets/e67315dc-5e33-45c7-a19f-060a195e9476" /># EXP-8-SIMULATION-OF-REGULATED-POWER-SUPPLY
 Aim
 To design and simulate a complete AC to DC power supply using LTspice, consisting of a transformer, bridge rectifier, smoothing capacitor, Zener diode, voltage regulator and load, and to observe the output waveform at each stage. 
 Software Required
@@ -31,9 +31,12 @@ Procedure
 •	Regulated output 
 •	Load voltage 
 ________________________________________
+circuit diagram
+<img width="1242" height="266" alt="image" src="https://github.com/user-attachments/assets/9a178ae7-4e0a-42cd-84d9-59b0c2804fd1" />
+
 Observation
 
-
+<img width="1723" height="315" alt="EXP 8 output" src="https://github.com/user-attachments/assets/e443e357-a878-4a88-9842-c8e801cb05bf" />
 
 
 1. AC Input Waveform
