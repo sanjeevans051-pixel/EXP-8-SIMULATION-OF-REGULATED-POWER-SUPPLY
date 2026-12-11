@@ -31,7 +31,11 @@ Procedure
 •	Regulated output 
 •	Load voltage 
 ________________________________________
+circuit diagram
+<img width="1242" height="266" alt="image" src="https://github.com/user-attachments/assets/e50d0a11-7e57-47e1-8743-2b719d628963" />
+
 Observation
+<img width="1723" height="315" alt="EXP 8 output" src="https://github.com/user-attachments/assets/9f23f800-5e73-4728-85ae-dfb4cab86e58" />
 
 
 
